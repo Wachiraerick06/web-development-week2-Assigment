@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>week 2</title>
+</head>
+<body>
+    <h1>Enhanced HTML Elements</h1>
+    <h2>Definition List</h2>
+    <dl>
+        <dt>USA</dt>
+        <dd>United States of America</dd>
+        <dt>UAE</dt>
+        <dd>United Arab Emirates</dd>
+        <dt>JS</dt>
+        <dd>JavaScript</dd>
+    </dl>
+    <h2> nested lists </h2>
+        <ol>
+            <li>cars
+                <ol type ="i">
+                    <li>Toyota
+                        <ol type="a">
+                            <li>Camry</li>
+                            <li>Corolla</li>
+                            <li>Prius</li>
+                        </ol>
+                    </li>
+                    <li>Mazda</li>
+                    <li>Nissan</li>
+
+                </ol>
+
+            </li>
+        <li>motorcycles
+            <ul>
+                <li>Honda</li>
+                <li>Yamaha</li>
+                <li>Kawasaki</li>
+            </ul>
+        </li>
+        </ol>
+        <h2> Multimedia </h2>
+        <h3> Images</h3>
+        <img src="https://images.pexels.com/photos/29858008/pexels-photo-29858008.jpeg" alt="Scenic wooden pathways" width="500" height="500">
+        <h3> Audio</h3>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <h3> Video</h3>
+        <video width="600" height="400" controls>
+            <source src="https://www.pexels.com/download/video/1093662/" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h2> Tables </h2>
+        <table border="1"> 
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Country</th>
+                </tr>
+                <tr>
+                    <td>Erick Wachira</td>
+                    <td>Male</td>
+                    <td>Kenya</td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td>Female</td>
+                    <td>UK</td>
+                </tr>
+            <tbody>
+
+            </tbody>
+        </table>
+        <h2>forms</h2>
+        <form action="https://example.com/submit" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">Male
+            <input type="radio" id="female" name="gender" value="female">Female
+            <br><br>
+            <label for="Country">Country:</label>
+            <select id="country" name="country">
+                <option value="usa">USA</option>
+                <option value="uae">UAE</option>
+                <option value="uk">UK</option>
+                <option value="kenya">Kenya</option>
+                <option value="canada">Canada</option>
+            </select>
+            <br><br>
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>
